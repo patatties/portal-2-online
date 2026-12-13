@@ -1,0 +1,16 @@
+{
+  "id": "portal-2",
+  "title": "Portal 2",
+  "type": "mod",
+  "version": "0.1.0",
+  "requires_vanilla": {
+    "files": ["portal2.exe", "bin/engine.dll", "portal2/bin/client.dll", "portal2/bin/server.dll"],
+    "sha256": {},
+    "_todo": "Fill sha256 from a clean Steam install of Portal 2 (AppID 620). The analysed zip copy was not a Steam copy and is not used."
+  },
+  "entry": "launcher/portal-2.exe",
+  "update": { "provider": "github-releases", "repo": "patatties/portal-2-online" },
+  "save_dir": "%DOCUMENTS%\\My Games\\Portal 2",
+  "requires_steam": true,
+  "multiplayer": { "lan": true, "steam": true, "steam_app_id": 620 }
+}

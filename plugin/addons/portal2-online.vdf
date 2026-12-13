@@ -1,0 +1,6 @@
+"Plugin"
+{
+	// Path is relative to the game folder (portal2\), without ".dll".
+	// TODO(vanilla): final location of our layer; the launcher must not write into vanilla.
+	"file"	"addons/portal2-online"
+}

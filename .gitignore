@@ -1,0 +1,45 @@
+# Build output
+/build*/
+/out/
+/dist/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.zip
+
+# Never commit game files (AGENTS 1): vanilla Portal 2 content
+*.vpk
+*.bsp
+*.bik
+*.sav
+*.vtf
+*.vmt
+*.mdl
+*.vvd
+*.vtx
+*.phy
+*.dem
+steam.inf
+gameinfo.txt
+steam_api.dll
+steam_appid.txt
+/portal2/
+/bin/
+/platform/
+/update/
+/portal2_dlc*/
+/vanilla/
+
+# Local work and personal data
+/work/
+config.cfg
+*.log
+
+# Editors
+.vs/
+.vscode/
+*.user
